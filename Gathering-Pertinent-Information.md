@@ -1,3 +1,4 @@
+# List of some basic components required
 |sl no|component|mechanism|link|
 |-----|---------|---------|----|
 |1|Buzzer|To produce alert sounds|https://youtu.be/K8AnlUT0ng0|
