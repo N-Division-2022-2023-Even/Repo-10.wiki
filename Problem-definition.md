@@ -15,3 +15,15 @@
 |9|What other functions are expected? | It should detect the coin ,rotate as per user input and strike at impact force| Function|
 |10|should it be movable or fixed?| Movable| Objective |
 |11|Do you want to alert mechanism in the machine? |Yes, the machine should alert after the completion of the game |Function| 
+ 
+## 1.2 Identifying Client's Objectives
+
+ | **Sl.no**| **Objectives**|
+ |------|-----------|
+|1|Machine should be semi-automatic |
+|2|It should be portable|
+|3|It should be user friendly|
+|4|It should be movable|
+
+## Problem definition 1.1
+Design a semi-automatic carrom robot ,it should be portable ,user friendly. It should be movable and hold the carrom bot to play the game. It should be semi-automatic and take user input. 
