@@ -1,4 +1,4 @@
-# Establishing Means-Morphological Chart
+# 3.1 Establishing Means-Morphological Chart
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
 |1|Holding the striker|Claw|Electromagnetic machanism|Rubber Gripper|Stepper Motor|
