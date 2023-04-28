@@ -17,7 +17,7 @@
 |11|Do you want to alert mechanism in the machine? |Yes, the machine should alert after the completion of the game |Function|
 
 ## Problem definition 1.1:
-Design a semi-automatic carrom playing , which is able to detect the coins, It should be portable, user friendly and rotate as per user input. It should be movable and rotate as per user instructions. Budget to build the robot should be within 5000Rs, Size of the carrom board need to be 60cm* 60cm. It should take the time 10 sec to strike the coin and it should regain its original position after striking the coin. Machine should not exceed the size of 60cm* 70cm.  Machine should be ready within 3months. Robot should alert the user after completion of the game. The robot should play the game 2hours continuously.
+Design a semi-automatic carrom playing , which is able to detect the coins, It should be portable, user friendly . It should be movable and rotate as per user instructions. Budget to build the robot should be within 5000Rs, Size of the carrom board need to be 60cm* 60cm. It should take the time 10 sec to strike the coin and it should regain its original position after striking the coin. Machine should not exceed the size of 60cm* 70cm.  Machine should be ready within 3months. Robot should alert the user after completion of the game. The robot should play the game 2hours continuously.
     
  
 ## 1.2 Identifying Client's Objectives
