@@ -47,7 +47,7 @@ Design a semi-automatic carrom playing robot ,it should be portable and user fri
 |04|Complete the designing process within 3 months|
 |05|It should take 10 sec to strike the coin|
 
-## Problem definition 1.4:
+## Problem definition 1.2:
 
 Design a semi-automatic carrom playing robot ,it should be portable and user friendly. It should be safety for users. It should be semi-automatic.
  The machine should be approximately 5kg in weight, budget of model complete within 5000Rs, the carrom board size 60cm* 60cm , duration to make the robot ready within 3 months. The machine should not exceed the size of 60cm*70cm. The robot should play for 2-3 hours continuously.
