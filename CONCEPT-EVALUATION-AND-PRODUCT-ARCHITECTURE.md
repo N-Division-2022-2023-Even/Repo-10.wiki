@@ -1,14 +1,3 @@
-## 2.1 Establishing Functions
-
-|SL.NO|FUNCTIONS|
-|---|---|
-|1|Hold the carrom striker|
-|2|Adjust firing angles|
-|3|Bot should hold the carrom board|
-|4|Bot should alert after game completion|
-|5|Detect the coins|
-|6|should take user input|
-|7|Bot should regain its position after striking|
 
 
 ## 2.2 Function Tree
